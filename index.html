@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fluxentis Corretora de Seguros | Proteção Inteligente e Premium</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Proteção inteligente para tudo o que realmente importa. Seguros, Consórcios e Planos de Saúde com atendimento especializado e acesso a mais de 40 seguradoras parceiras no Brasil. Conecte-se com a Fluxentis em Taubaté - SP.">
+  <meta name="keywords" content="corretora de seguros, seguro auto premium, consórcio, plano de saúde, seguro viagem, taubaté seguros, fluxentis, lojacorr, porto seguro, seguro de vida">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.fluxentis.com.br">
+  <meta property="og:title" content="Fluxentis Corretora de Seguros | Proteção Inteligente">
+  <meta property="og:description" content="Seguros, Consórcios e Planos de Saúde com atendimento especializado e acesso às maiores seguradoras do Brasil.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1200">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://www.fluxentis.com.br">
+  <meta property="twitter:title" content="Fluxentis Corretora de Seguros">
+  <meta property="twitter:description" content="Seguros, Consórcios e Planos de Saúde de alto padrão.">
+  <meta property="twitter:image" content="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1200">
+
+  <!-- Google Fonts & Tailwind -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0F172A',
+            royalBlue: '#2563EB',
+            fluidCyan: '#06B6D4',
+            pureSilver: '#F8FAFC',
+            slateMuted: '#1E293B',
+            darkBlueGray: '#334155'
+          },
+          fontFamily: {
+            display: ['Sora', 'sans-serif'],
+            body: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Leaflet CSS (Map) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+
+  <!-- JSON-LD Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "InsuranceAgency",
+    "name": "Fluxentis Corretora de Seguros",
+    "alternateName": "Fluxentis Seguros",
+    "url": "https://www.fluxentis.com.br",
+    "logo": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=150",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
+    "description": "Corretora de seguros de alto padrão integrante da Rede LojaCorr, oferecendo proteção inteligente de riscos corporativos e patrimoniais.",
+    "telephone": "+55-12-98112-2726",
+    "email": "contato@fluxentis.com.br",
+    "priceRange": "$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Brigadeiro Faria Lima, 3477 (Atendimento em Taubaté / Nacional)",
+      "addressLocality": "Taubaté",
+      "addressRegion": "SP",
+      "postalCode": "12030-000",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "-23.0253",
+      "longitude": "-45.5552"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:30",
+      "closes": "18:30"
+    }
+  }
+  </script>
+</head>
+<body class="bg-obsidian text-pureSilver font-body antialiased selection:bg-fluidCyan selection:text-obsidian overflow-x-hidden">
+
+  <!-- Dynamic Ambient Animated Gradient Background -->
+  <div class="fixed top-0 left-0 w-full h-full pointer-events-none z-0 overflow-hidden">
+    <div class="absolute top-[-20%] left-[-20%] w-[60%] h-[60%] bg-royalBlue/10 rounded-full blur-[150px] animate-pulse"></div>
+    <div class="absolute bottom-[-20%] right-[-20%] w-[60%] h-[60%] bg-fluidCyan/15 rounded-full blur-[150px] animate-pulse" style="animation-delay: 3s;"></div>
+  </div>
+
+  <!-- Header / Navigation (Apple/Stripe Glassmorphism) -->
+  <header class="fixed top-0 left-0 w-full z-50 transition-all duration-500 header-glass border-b border-white/5 py-5">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#home" class="flex items-center space-x-3 group">
+        <div class="relative w-10 h-10 bg-gradient-to-tr from-royalBlue to-fluidCyan rounded-xl flex items-center justify-center shadow-lg shadow-royalBlue/25">
+          <i data-lucide="shield" class="w-5 h-5 text-white font-bold"></i>
+          <span class="absolute inset-0 bg-white/20 rounded-xl blur-sm opacity-0 group-hover:opacity-100 transition-opacity"></span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display font-extrabold text-xl tracking-tight text-white leading-none">FLUXENTIS</span>
+          <span class="text-[9px] tracking-[0.25em] text-fluidCyan font-bold mt-1">CORRETORA DE SEGUROS</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center space-x-8 font-display text-xs font-semibold uppercase tracking-wider">
+        <a href="#home" class="nav-link hover:text-fluidCyan text-white/80 transition-all py-2 relative">Início</a>
+        <a href="#produtos" class="nav-link hover:text-fluidCyan text-white/80 transition-all py-2 relative">Nossos Seguros</a>
+        <a href="#sobre" class="nav-link hover:text-fluidCyan text-white/80 transition-all py-2 relative">Sobre Nós</a>
+        <a href="#contato" class="nav-link hover:text-fluidCyan text-white/80 transition-all py-2 relative">Contato</a>
+      </nav>
+
+      <!-- CTA Action Header -->
+      <div class="hidden md:flex items-center space-x-4">
+        <button onclick="window.openModal()" class="btn-glow text-white bg-gradient-to-r from-royalBlue to-fluidCyan font-bold px-6 py-2.5 rounded-xl text-xs uppercase tracking-wider transition-all duration-300">
+          Solicitar Cotação
+        </button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden text-white hover:text-fluidCyan transition-colors focus:outline-none" aria-label="Menu principal">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-obsidian/95 backdrop-blur-xl border-b border-white/10 py-6 px-6 flex flex-col space-y-4 md:hidden">
+      <a href="#home" class="mobile-nav-link text-lg font-display font-medium text-white/95 hover:text-fluidCyan transition-colors py-2">Início</a>
+      <a href="#produtos" class="mobile-nav-link text-lg font-display font-medium text-white/95 hover:text-fluidCyan transition-colors py-2">Nossos Seguros</a>
+      <a href="#sobre" class="mobile-nav-link text-lg font-display font-medium text-white/95 hover:text-fluidCyan transition-colors py-2">Sobre Nós</a>
+      <a href="#contato" class="mobile-nav-link text-lg font-display font-medium text-white/95 hover:text-fluidCyan transition-colors py-2">Contato</a>
+      <hr class="border-white/10 my-2">
+      <button onclick="window.openModal()" class="w-full text-center text-white bg-gradient-to-r from-royalBlue to-fluidCyan font-bold py-3.5 rounded-xl shadow-lg uppercase tracking-wider text-xs">
+        Solicitar Cotação
+      </button>
+    </div>
+  </header>
+
+  <!-- Emergency Banner -->
+  <div class="bg-gradient-to-r from-red-600 to-royalBlue text-white py-2.5 text-center text-[11px] font-bold uppercase tracking-widest relative z-30 flex justify-center items-center gap-2 mt-24">
+    <i data-lucide="bell" class="w-4 h-4 animate-bounce text-fluidCyan"></i>
+    <span>Atendimento em todo o Brasil | WhatsApp: (12) 98112-2726</span>
+  </div>
+
+  <!-- Main Content SPA -->
+  <main class="relative z-10">
+
+    <!-- VIEW: HOME -->
+    <div id="view-home" class="spa-view hidden">
+      
+      <!-- Hero Section -->
+      <section class="relative min-h-[85vh] flex items-center pt-8 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+          
+          <div class="lg:col-span-7 flex flex-col justify-center scroll-reveal">
+            <!-- Premium Badge -->
+            <div class="inline-flex items-center space-x-2 bg-royalBlue/10 border border-royalBlue/30 px-4 py-2 rounded-full w-fit mb-6">
+              <span class="w-2 h-2 rounded-full bg-fluidCyan animate-ping"></span>
+              <span class="text-[10px] font-bold text-fluidCyan tracking-widest uppercase">Integrante da Rede LojaCorr</span>
+            </div>
+            
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-display font-extrabold text-white leading-[1.15] mb-6 tracking-tight">
+              Proteção inteligente para tudo o que realmente importa.
+            </h1>
+            
+            <p class="text-base md:text-lg text-pureSilver/70 font-light mb-8 max-w-2xl leading-relaxed">
+              Seguros, Consórcios e Planos de Saúde com atendimento especializado e acesso às maiores seguradoras do Brasil.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+              <button onclick="window.openModal()" class="btn-glow text-white bg-gradient-to-r from-royalBlue to-fluidCyan font-bold px-8 py-4 rounded-xl shadow-lg shadow-royalBlue/30 transition-all text-center uppercase tracking-wider text-xs">
+                Solicitar Cotação
+              </button>
+              <a href="https://wa.me/5512981122726" target="_blank" class="flex items-center justify-center gap-2 border border-white/10 bg-slateMuted/40 hover:bg-slateMuted hover:border-fluidCyan/50 px-8 py-4 rounded-xl font-bold text-white transition-all text-xs uppercase tracking-wider">
+                <i data-lucide="message-square" class="w-4 h-4 text-fluidCyan"></i>
+                Falar no WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Image with Glass Card overlay -->
+          <div class="lg:col-span-5 relative scroll-reveal" style="transition-delay: 200ms;">
+            <div class="relative w-full max-w-[480px] mx-auto aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border border-white/10 group">
+              <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800" alt="Fluxentis Corretora" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent"></div>
+              <div class="absolute bottom-6 left-6 right-6 p-6 rounded-2xl glassmorphism border border-white/10 shadow-2xl flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                  <div class="w-10 h-10 rounded-lg bg-royalBlue/20 flex items-center justify-center">
+                    <i data-lucide="check-circle-2" class="w-5 h-5 text-fluidCyan"></i>
+                  </div>
+                  <div>
+                    <h4 class="text-xs font-bold text-white tracking-wide">40+ Seguradoras</h4>
+                    <p class="text-[10px] text-pureSilver/60">As melhores opções</p>
+                  </div>
+                </div>
+                <span class="text-[10px] font-bold text-fluidCyan bg-fluidCyan/10 px-3 py-1 rounded-full border border-fluidCyan/20">100% DIGITAL</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Stats Section -->
+      <section class="py-16 bg-slateMuted/20 border-y border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div class="text-center scroll-reveal">
+            <span class="block text-4xl md:text-5xl font-display font-extrabold text-fluidCyan tracking-tight"><span class="count-up" data-target="40">0</span>+</span>
+            <span class="text-xs text-pureSilver/60 uppercase tracking-widest font-semibold mt-2 block">Seguradoras</span>
+          </div>
+          <div class="text-center scroll-reveal" style="transition-delay: 100ms;">
+            <span class="block text-4xl md:text-5xl font-display font-extrabold text-white tracking-tight flex justify-center items-center">
+              <span class="count-up" data-target="100">0</span>%
+            </span>
+            <span class="text-xs text-pureSilver/60 uppercase tracking-widest font-semibold mt-2 block">Atendimento Nacional</span>
+          </div>
+          <div class="text-center scroll-reveal" style="transition-delay: 200ms;">
+            <span class="block text-4xl md:text-5xl font-display font-extrabold text-fluidCyan tracking-tight"><span class="count-up" data-target="15">0</span>+</span>
+            <span class="text-xs text-pureSilver/60 uppercase tracking-widest font-semibold mt-2 block">Produtos</span>
+          </div>
+          <div class="text-center scroll-reveal" style="transition-delay: 300ms;">
+            <span class="block text-4xl md:text-5xl font-display font-extrabold text-white tracking-tight">★★★★★</span>
+            <span class="text-xs text-pureSilver/60 uppercase tracking-widest font-semibold mt-2 block">Excelência no Atendimento</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOME PAGE: THREE REQUIRED FEATURED PRODUCTS ONLY -->
+      <section class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 scroll-reveal">
+          <span class="text-fluidCyan text-xs uppercase tracking-widest font-bold mb-2 block">Nossas Especialidades</span>
+          <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-4">Soluções em Destaque</h2>
+          <p class="text-pureSilver/60 max-w-xl mx-auto text-sm">Garantia e planejamento sob medida com as melhores coberturas do mercado.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Card 1: Seguro Auto -->
+          <div class="card-glass rounded-2xl p-8 border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full scroll-reveal">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="car" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-3">Seguro Auto</h3>
+              <p class="text-pureSilver/70 text-sm leading-relaxed mb-6">
+                Proteção completa para seu veículo. Cobertura contra sinistros, colisões, roubos, danos a terceiros e assistência completa 24h em qualquer lugar do Brasil.
+              </p>
+            </div>
+            <button onclick="window.openModal('Seguro Auto')" class="w-full text-center text-xs font-bold uppercase tracking-wider border border-white/10 hover:border-fluidCyan hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all duration-300 bg-slateMuted/50 text-white">
+              Solicitar Cotação
+            </button>
+          </div>
+
+          <!-- Card 2: Seguro Viagem -->
+          <div class="card-glass rounded-2xl p-8 border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full scroll-reveal" style="transition-delay: 100ms;">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="plane" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-3">Seguro Viagem</h3>
+              <p class="text-pureSilver/70 text-sm leading-relaxed mb-6">
+                Viaje com tranquilidade. Ampla cobertura para despesas médicas de urgência, cancelamento de voos, extravio de bagagem e suporte bilíngue 24 horas.
+              </p>
+            </div>
+            <button onclick="window.openModal('Seguro Viagem')" class="w-full text-center text-xs font-bold uppercase tracking-wider border border-white/10 hover:border-fluidCyan hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all duration-300 bg-slateMuted/50 text-white">
+              Solicitar Cotação
+            </button>
+          </div>
+
+          <!-- Card 3: Consórcios -->
+          <div class="card-glass rounded-2xl p-8 border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full scroll-reveal" style="transition-delay: 200ms;">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="wallet" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-3">Consórcios</h3>
+              <p class="text-pureSilver/70 text-sm leading-relaxed mb-6">
+                Planeje a aquisição de imóveis, automóveis de luxo ou maquinário sem arcar com juros altos. A maneira inteligente de poupar e conquistar patrimônio.
+              </p>
+            </div>
+            <button onclick="window.openModal('Consórcios')" class="w-full text-center text-xs font-bold uppercase tracking-wider border border-white/10 hover:border-fluidCyan hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all duration-300 bg-slateMuted/50 text-white">
+              Solicitar Cotação
+            </button>
+          </div>
+        </div>
+
+        <div class="text-center mt-12 scroll-reveal">
+          <a href="#produtos" class="inline-flex items-center gap-2 btn-glow bg-gradient-to-r from-royalBlue to-fluidCyan text-white font-bold px-8 py-4 rounded-xl transition-all uppercase tracking-wider text-xs">
+            <span>Conheça todos os seguros</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- Elegant Differentials Section -->
+      <section class="py-24 bg-slateMuted/20 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="text-center mb-16 scroll-reveal">
+            <span class="text-fluidCyan text-xs uppercase tracking-widest font-bold mb-2 block">Diferenciais</span>
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-4">Por que escolher a Fluxentis?</h2>
+            <p class="text-pureSilver/60 max-w-xl mx-auto text-sm">Estruturamos soluções que priorizam sua segurança com transparência e agilidade absoluta.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="p-8 rounded-2xl bg-slateMuted/40 border border-white/5 hover:border-royalBlue/30 transition-all duration-300 scroll-reveal">
+              <i data-lucide="globe" class="w-8 h-8 text-fluidCyan mb-4"></i>
+              <h4 class="text-lg font-display font-semibold text-white mb-2">Atendimento Nacional</h4>
+              <p class="text-pureSilver/60 text-sm">Operamos e entregamos suporte qualificado em qualquer estado e região do território brasileiro.</p>
+            </div>
+            <div class="p-8 rounded-2xl bg-slateMuted/40 border border-white/5 hover:border-royalBlue/30 transition-all duration-300 scroll-reveal" style="transition-delay: 50ms;">
+              <i data-lucide="network" class="w-8 h-8 text-fluidCyan mb-4"></i>
+              <h4 class="text-lg font-display font-semibold text-white mb-2">Rede LojaCorr</h4>
+              <p class="text-pureSilver/60 text-sm">Integrantes oficiais da maior rede nacional de corretores independentes de seguros.</p>
+            </div>
+            <div class="p-8 rounded-2xl bg-slateMuted/40 border border-white/5 hover:border-royalBlue/30 transition-all duration-300 scroll-reveal" style="transition-delay: 100ms;">
+              <i data-lucide="shield-check" class="w-8 h-8 text-fluidCyan mb-4"></i>
+              <h4 class="text-lg font-display font-semibold text-white mb-2">Mais de 40 Seguradoras</h4>
+              <p class="text-pureSilver/60 text-sm">Cotações precisas baseadas na ampla concorrência do portfólio das maiores companhias do mundo.</p>
+            </div>
+            <div class="p-8 rounded-2xl bg-slateMuted/40 border border-white/5 hover:border-royalBlue/30 transition-all duration-300 scroll-reveal" style="transition-delay: 150ms;">
+              <i data-lucide="smile" class="w-8 h-8 text-fluidCyan mb-4"></i>
+              <h4 class="text-lg font-display font-semibold text-white mb-2">Atendimento Humanizado</h4>
+              <p class="text-pureSilver/60 text-sm">Especialistas prontos para ouvir, analisar e recomendar a alternativa mais segura e viável para você.</p>
+            </div>
+            <div class="p-8 rounded-2xl bg-slateMuted/40 border border-white/5 hover:border-royalBlue/30 transition-all duration-300 scroll-reveal" style="transition-delay: 200ms;">
+              <i data-lucide="award" class="w-8 h-8 text-fluidCyan mb-4"></i>
+              <h4 class="text-lg font-display font-semibold text-white mb-2">Consultoria Especializada</h4>
+              <p class="text-pureSilver/60 text-sm">Mapeamento dinâmico de riscos e acompanhamento preventivo das cláusulas e termos contratuais.</p>
+            </div>
+            <div class="p-8 rounded-2xl bg-slateMuted/40 border border-white/5 hover:border-royalBlue/30 transition-all duration-300 scroll-reveal" style="transition-delay: 250ms;">
+              <i data-lucide="cpu" class="w-8 h-8 text-fluidCyan mb-4"></i>
+              <h4 class="text-lg font-display font-semibold text-white mb-2">Processo 100% Digital</h4>
+              <p class="text-pureSilver/60 text-sm">Fácil envio de documentos, assinatura digital simplificada e suporte total online de sinistros.</p>
+            </div>
+            <div class="p-8 rounded-2xl bg-slateMuted/40 border border-white/5 hover:border-royalBlue/30 transition-all duration-300 scroll-reveal lg:col-span-3 lg:max-w-md lg:mx-auto" style="transition-delay: 300ms;">
+              <i data-lucide="user-check" class="w-8 h-8 text-fluidCyan mb-4"></i>
+              <h4 class="text-lg font-display font-semibold text-white mb-2">Atendimento Personalizado</h4>
+              <p class="text-pureSilver/60 text-sm">Desenvolvimento sob demanda para frotas comerciais, corporações, indivíduos de alta renda ou startups.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works (Timeline) -->
+      <section class="py-24 max-w-5xl mx-auto px-6">
+        <div class="text-center mb-16 scroll-reveal">
+          <span class="text-fluidCyan text-xs uppercase tracking-widest font-bold mb-2 block">Passo a Passo</span>
+          <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-4">Como Funciona</h2>
+          <p class="text-pureSilver/60 text-sm">Sua proteção contratada sem burocracias de forma transparente e ágil.</p>
+        </div>
+
+        <!-- Modern Horizontal/Vertical Timeline -->
+        <div class="relative pl-8 border-l-2 border-royalBlue/20 space-y-12 ml-4">
+          <!-- Step 1 -->
+          <div class="relative scroll-reveal">
+            <span class="absolute -left-[41px] top-1 w-6 h-6 rounded-full bg-fluidCyan flex items-center justify-center text-obsidian font-bold text-xs">1</span>
+            <h3 class="text-lg font-display font-bold text-white mb-1">Solicite sua cotação</h3>
+            <p class="text-pureSilver/60 text-sm max-w-2xl">Use o formulário interativo de 4 etapas em nosso site ou conecte-se direto no WhatsApp.</p>
+          </div>
+          <!-- Step 2 -->
+          <div class="relative scroll-reveal" style="transition-delay: 100ms;">
+            <span class="absolute -left-[41px] top-1 w-6 h-6 rounded-full bg-fluidCyan flex items-center justify-center text-obsidian font-bold text-xs">2</span>
+            <h3 class="text-lg font-display font-bold text-white mb-1">Receba diversas propostas</h3>
+            <p class="text-pureSilver/60 text-sm max-w-2xl">Nossa plataforma de dados busca soluções sob medida entre mais de 40 seguradoras nacionais e internacionais.</p>
+          </div>
+          <!-- Step 3 -->
+          <div class="relative scroll-reveal" style="transition-delay: 200ms;">
+            <span class="absolute -left-[41px] top-1 w-6 h-6 rounded-full bg-fluidCyan flex items-center justify-center text-obsidian font-bold text-xs">3</span>
+            <h3 class="text-lg font-display font-bold text-white mb-1">Compare coberturas</h3>
+            <p class="text-pureSilver/60 text-sm max-w-2xl">Apresentamos um layout fácil e livre de letras miúdas para avaliar prós, contras e franquias.</p>
+          </div>
+          <!-- Step 4 -->
+          <div class="relative scroll-reveal" style="transition-delay: 300ms;">
+            <span class="absolute -left-[41px] top-1 w-6 h-6 rounded-full bg-fluidCyan flex items-center justify-center text-obsidian font-bold text-xs">4</span>
+            <h3 class="text-lg font-display font-bold text-white mb-1">Escolha a melhor opção</h3>
+            <p class="text-pureSilver/60 text-sm max-w-2xl">Encontramos o melhor custo-benefício de acordo com sua rotina de vida ou orçamento de negócios.</p>
+          </div>
+          <!-- Step 5 -->
+          <div class="relative scroll-reveal" style="transition-delay: 400ms;">
+            <span class="absolute -left-[41px] top-1 w-6 h-6 rounded-full bg-fluidCyan flex items-center justify-center text-obsidian font-bold text-xs">5</span>
+            <h3 class="text-lg font-display font-bold text-white mb-1">Contrate online</h3>
+            <p class="text-pureSilver/60 text-sm max-w-2xl">Aprovação ágil, assinatura online imediata e recebimento seguro de sua apólice por canais digitais.</p>
+          </div>
+          <!-- Step 6 -->
+          <div class="relative scroll-reveal" style="transition-delay: 500ms;">
+            <span class="absolute -left-[41px] top-1 w-6 h-6 rounded-full bg-gradient-to-r from-royalBlue to-fluidCyan flex items-center justify-center text-white font-bold text-xs">6</span>
+            <h3 class="text-lg font-display font-bold text-white mb-1">Conte sempre com nosso suporte</h3>
+            <p class="text-pureSilver/60 text-sm max-w-2xl">Atendimento consultivo e equipe de sinistros ativa 24 horas por dia para amparar você nos momentos necessários.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials (Apple style Cards) -->
+      <section class="py-24 bg-slateMuted/10 border-t border-white/5 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="text-center mb-16 scroll-reveal">
+            <span class="text-fluidCyan text-xs uppercase tracking-widest font-bold mb-2 block">Depoimentos</span>
+            <h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-4">Experiências Reais</h2>
+            <p class="text-pureSilver/60 text-sm max-w-xl mx-auto">Histórias de tranquilidade e excelência compartilhadas pelos nossos segurados.</p>
+          </div>
+
+          <div class="relative overflow-hidden max-w-3xl mx-auto scroll-reveal">
+            <div id="testimonial-carousel" class="flex transition-transform duration-500 ease-out">
+              <!-- Item 1 -->
+              <div class="w-full shrink-0 px-4">
+                <div class="card-glass p-8 md:p-12 rounded-2xl border border-white/5 text-center relative">
+                  <span class="text-fluidCyan text-3xl block mb-4">★★★★★</span>
+                  <p class="text-base md:text-lg text-white/95 font-light italic leading-relaxed mb-6">
+                    "Excelente atendimento. Tiraram todas as dúvidas da nossa equipe sobre as apólices do seguro de frotas e de responsabilidade civil corporativa de forma transparente."
+                  </p>
+                  <h4 class="font-display font-bold text-white">Roberto Alencar</h4>
+                  <span class="text-xs text-fluidCyan uppercase tracking-widest font-semibold">Taubaté - SP</span>
+                </div>
+              </div>
+              <!-- Item 2 -->
+              <div class="w-full shrink-0 px-4">
+                <div class="card-glass p-8 md:p-12 rounded-2xl border border-white/5 text-center relative">
+                  <span class="text-fluidCyan text-3xl block mb-4">★★★★★</span>
+                  <p class="text-base md:text-lg text-white/95 font-light italic leading-relaxed mb-6">
+                    "Equipe extremamente atenciosa. Encontramos o plano de saúde ideal para os nossos colaboradores com excelentes hospitais parceiros em todo o Brasil."
+                  </p>
+                  <h4 class="font-display font-bold text-white">Juliana M. Souza</h4>
+                  <span class="text-xs text-fluidCyan uppercase tracking-widest font-semibold">São Paulo - SP</span>
+                </div>
+              </div>
+              <!-- Item 3 -->
+              <div class="w-full shrink-0 px-4">
+                <div class="card-glass p-8 md:p-12 rounded-2xl border border-white/5 text-center relative">
+                  <span class="text-fluidCyan text-3xl block mb-4">★★★★★</span>
+                  <p class="text-base md:text-lg text-white/95 font-light italic leading-relaxed mb-6">
+                    "Consegui economizar no meu seguro e ter uma cobertura muito superior à que tinha antes. O processo de cotação foi extremamente fluido e digital."
+                  </p>
+                  <h4 class="font-display font-bold text-white">Lucas Andrade</h4>
+                  <span class="text-xs text-fluidCyan uppercase tracking-widest font-semibold">Taubaté - SP</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dots Navigation -->
+            <div class="flex justify-center space-x-3 mt-8" id="carousel-dots">
+              <button class="w-2.5 h-2.5 rounded-full bg-fluidCyan" data-slide="0" aria-label="Slide 1"></button>
+              <button class="w-2.5 h-2.5 rounded-full bg-white/20 hover:bg-white/40 transition-colors" data-slide="1" aria-label="Slide 2"></button>
+              <button class="w-2.5 h-2.5 rounded-full bg-white/20 hover:bg-white/40 transition-colors" data-slide="2" aria-label="Slide 3"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Partners Section (Grey to Color Hover) -->
+      <section class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16 scroll-reveal">
+          <span class="text-fluidCyan text-xs uppercase tracking-widest font-bold mb-2 block">Parceiros Globais</span>
+          <h2 class="text-2xl md:text-3xl font-display font-bold text-white mb-4">Mais de 40 seguradoras parceiras.</h2>
+          <p class="text-pureSilver/60 text-sm">Garantia e robustez em cada apólice com marcas reconhecidas mundialmente.</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 items-center">
+          <div class="partner-card bg-slateMuted/20 p-6 rounded-xl border border-white/5 text-center text-sm font-semibold text-pureSilver/50 hover:text-white transition-all duration-300 scroll-reveal">Porto Seguro</div>
+          <div class="partner-card bg-slateMuted/20 p-6 rounded-xl border border-white/5 text-center text-sm font-semibold text-pureSilver/50 hover:text-white transition-all duration-300 scroll-reveal" style="transition-delay: 50ms;">Allianz</div>
+          <div class="partner-card bg-slateMuted/20 p-6 rounded-xl border border-white/5 text-center text-sm font-semibold text-pureSilver/50 hover:text-white transition-all duration-300 scroll-reveal" style="transition-delay: 100ms;">Tokio Marine</div>
+          <div class="partner-card bg-slateMuted/20 p-6 rounded-xl border border-white/5 text-center text-sm font-semibold text-pureSilver/50 hover:text-white transition-all duration-300 scroll-reveal" style="transition-delay: 150ms;">Bradesco Seguros</div>
+          <div class="partner-card bg-slateMuted/20 p-6 rounded-xl border border-white/5 text-center text-sm font-semibold text-pureSilver/50 hover:text-white transition-all duration-300 scroll-reveal" style="transition-delay: 200ms;">Liberty Seguros</div>
+          <div class="partner-card bg-slateMuted/20 p-6 rounded-xl border border-white/5 text-center text-sm font-semibold text-pureSilver/50 hover:text-white transition-all duration-300 scroll-reveal" style="transition-delay: 250ms;">Mapfre</div>
+        </div>
+      </section>
+
+    </div>
+
+
+    <!-- VIEW: PRODUTOS (The remaining 12 products) -->
+    <div id="view-produtos" class="spa-view hidden">
+      <section class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <span class="text-fluidCyan text-xs uppercase tracking-widest font-bold mb-2 block">Portfólio de Seguros</span>
+          <h1 class="text-4xl md:text-5xl font-display font-extrabold text-white mb-6">Nossas Coberturas e Planos</h1>
+          <p class="text-pureSilver/60 max-w-2xl mx-auto text-sm">Garantimos tranquilidade com soluções desenhadas com precisão matemática para proteger riscos complexos, empresas e famílias brasileiras.</p>
+        </div>
+
+        <!-- 12 Products Modern Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- 1. Seguro Residencial -->
+          <div class="card-glass p-8 rounded-2xl border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="home" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-2">Seguro Residencial</h3>
+              <p class="text-pureSilver/60 text-sm leading-relaxed mb-6">Tranquilidade total para seu lar. Amparo financeiro contra incêndio, danos elétricos, vendavais, roubos e suporte de chaveiro/eletricista 24h.</p>
+            </div>
+            <button onclick="window.openModal('Seguro Residencial')" class="w-full text-center text-xs font-bold uppercase tracking-wider bg-slateMuted hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all border border-white/10 hover:border-fluidCyan">
+              Solicitar Cotação
+            </button>
+          </div>
+
+          <!-- 2. Seguro Empresarial -->
+          <div class="card-glass p-8 rounded-2xl border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="building-2" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-2">Seguro Empresarial</h3>
+              <p class="text-pureSilver/60 text-sm leading-relaxed mb-6">Proteção sob medida para a sua empresa. Blindagem patrimonial para escritórios, indústrias, comércios, maquinários e lucros cessantes.</p>
+            </div>
+            <button onclick="window.openModal('Seguro Empresarial')" class="w-full text-center text-xs font-bold uppercase tracking-wider bg-slateMuted hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all border border-white/10 hover:border-fluidCyan">
+              Solicitar Cotação
+            </button>
+          </div>
+
+          <!-- 3. Seguro de Vida -->
+          <div class="card-glass p-8 rounded-2xl border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="heart" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-2">Seguro de Vida</h3>
+              <p class="text-pureSilver/60 text-sm leading-relaxed mb-6">Planejamento e estabilidade financeira familiar. Soluções completas com coberturas para invalidez por acidente, doenças graves ou sucessão patrimonial.</p>
+            </div>
+            <button onclick="window.openModal('Seguro de Vida')" class="w-full text-center text-xs font-bold uppercase tracking-wider bg-slateMuted hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all border border-white/10 hover:border-fluidCyan">
+              Solicitar Cotação
+            </button>
+          </div>
+
+          <!-- 4. Seguro Condomínio -->
+          <div class="card-glass p-8 rounded-2xl border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="shield-alert" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-2">Seguro Condomínio</h3>
+              <p class="text-pureSilver/60 text-sm leading-relaxed mb-6">Proteção legal completa para condomínios verticais ou horizontais. Seguro obrigatório cobrindo sinistros estruturais e responsabilidade do síndico.</p>
+            </div>
+            <button onclick="window.openModal('Seguro Condomínio')" class="w-full text-center text-xs font-bold uppercase tracking-wider bg-slateMuted hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all border border-white/10 hover:border-fluidCyan">
+              Solicitar Cotação
+            </button>
+          </div>
+
+          <!-- 5. Seguro Rural -->
+          <div class="card-glass p-8 rounded-2xl border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="sprout" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-2">Seguro Rural</h3>
+              <p class="text-pureSilver/60 text-sm leading-relaxed mb-6">Garanta o sucesso da sua lavoura e insumos. Cobertura robusta contra granizo, secas severas, geadas, tempestades e quebras de safra.</p>
+            </div>
+            <button onclick="window.openModal('Seguro Rural')" class="w-full text-center text-xs font-bold uppercase tracking-wider bg-slateMuted hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all border border-white/10 hover:border-fluidCyan">
+              Solicitar Cotação
+            </button>
+          </div>
+
+          <!-- 6. Seguro Transporte -->
+          <div class="card-glass p-8 rounded-2xl border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="truck" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-2">Seguro Transporte</h3>
+              <p class="text-pureSilver/60 text-sm leading-relaxed mb-6">Sua carga protegida em qualquer estrada, porto ou aeroporto do país. Proteção total contra roubos de cargas, avarias e acidentes logísticos.</p>
+            </div>
+            <button onclick="window.openModal('Seguro Transporte')" class="w-full text-center text-xs font-bold uppercase tracking-wider bg-slateMuted hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all border border-white/10 hover:border-fluidCyan">
+              Solicitar Cotação
+            </button>
+          </div>
+
+          <!-- 7. Seguro Responsabilidade Civil -->
+          <div class="card-glass p-8 rounded-2xl border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="scale" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-2">Seguro Responsabilidade Civil</h3>
+              <p class="text-pureSilver/60 text-sm leading-relaxed mb-6">Proteção patrimonial completa (D&O / E&O) para diretores, conselheiros, médicos ou engenheiros contra erros ou omissões de gestão.</p>
+            </div>
+            <button onclick="window.openModal('Seguro Responsabilidade Civil')" class="w-full text-center text-xs font-bold uppercase tracking-wider bg-slateMuted hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all border border-white/10 hover:border-fluidCyan">
+              Solicitar Cotação
+            </button>
+          </div>
+
+          <!-- 8. Seguro Equipamentos -->
+          <div class="card-glass p-8 rounded-2xl border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="laptop" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-2">Seguro Equipamentos</h3>
+              <p class="text-pureSilver/60 text-sm leading-relaxed mb-6">Garantia para dispositivos portáteis, laptops corporativos, smartphones, câmeras ou laboratórios contra danos de quedas e roubos de eletrônicos.</p>
+            </div>
+            <button onclick="window.openModal('Seguro Equipamentos')" class="w-full text-center text-xs font-bold uppercase tracking-wider bg-slateMuted hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all border border-white/10 hover:border-fluidCyan">
+              Solicitar Cotação
+            </button>
+          </div>
+
+          <!-- 9. Seguro Máquinas Agrícolas -->
+          <div class="card-glass p-8 rounded-2xl border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="tractor" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-2">Seguro Máquinas Agrícolas</h3>
+              <p class="text-pureSilver/60 text-sm leading-relaxed mb-6">Proteção dedicada a tratores, colheitadeiras, pivôs e implementos agrícolas contra incêndio, roubo, quebra acidental de peças e danos elétricos.</p>
+            </div>
+            <button onclick="window.openModal('Seguro Máquinas Agrícolas')" class="w-full text-center text-xs font-bold uppercase tracking-wider bg-slateMuted hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all border border-white/10 hover:border-fluidCyan">
+              Solicitar Cotação
+            </button>
+          </div>
+
+          <!-- 10. Seguro Náutico -->
+          <div class="card-glass p-8 rounded-2xl border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="anchor" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-2">Seguro Náutico</h3>
+              <p class="text-pureSilver/60 text-sm leading-relaxed mb-6">Navegue seguro por todo o Brasil. Coberturas específicas para lanchas, veleiros, iates ou jet skis contra sinistros, acidentes ou salvamento náutico.</p>
+            </div>
+            <button onclick="window.openModal('Seguro Náutico')" class="w-full text-center text-xs font-bold uppercase tracking-wider bg-slateMuted hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all border border-white/10 hover:border-fluidCyan">
+              Solicitar Cotação
+            </button>
+          </div>
+
+          <!-- 11. Plano de Saúde -->
+          <div class="card-glass p-8 rounded-2xl border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="heart-pulse" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-2">Plano de Saúde</h3>
+              <p class="text-pureSilver/60 text-sm leading-relaxed mb-6">Rede referenciada premium de hospitais, clínicas e exames. Excelente atendimento individual, familiar ou empresarial com reembolso simplificado.</p>
+            </div>
+            <button onclick="window.openModal('Plano de Saúde')" class="w-full text-center text-xs font-bold uppercase tracking-wider bg-slateMuted hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all border border-white/10 hover:border-fluidCyan">
+              Solicitar Cotação
+            </button>
+          </div>
+
+          <!-- 12. Plano Odontológico -->
+          <div class="card-glass p-8 rounded-2xl border border-white/5 hover:border-fluidCyan/30 transition-all duration-300 group flex flex-col justify-between h-full">
+            <div>
+              <div class="w-12 h-12 bg-royalBlue/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="sparkles" class="w-6 h-6 text-fluidCyan"></i>
+              </div>
+              <h3 class="text-xl font-display font-bold text-white mb-2">Plano Odontológico</h3>
+              <p class="text-pureSilver/60 text-sm leading-relaxed mb-6">Tratamento bucal completo, preventivo, cirurgias e canais. Cuide da saúde do seu sorriso com ampla rede de consultórios conveniados.</p>
+            </div>
+            <button onclick="window.openModal('Plano Odontológico')" class="w-full text-center text-xs font-bold uppercase tracking-wider bg-slateMuted hover:bg-fluidCyan hover:text-obsidian py-3.5 rounded-xl transition-all border border-white/10 hover:border-fluidCyan">
+              Solicitar Cotação
+            </button>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+
+    <!-- VIEW: SOBRE -->
+    <div id="view-sobre" class="spa-view hidden">
+      <section class="py-24 max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+          
+          <div class="lg:col-span-6">
+            <span class="text-fluidCyan text-xs uppercase tracking-widest font-bold mb-3 block">Institucional</span>
+            <h1 class="text-4xl md:text-5xl font-display font-extrabold text-white mb-6 leading-[1.15]">
+              Inteligência consultiva que busca o melhor para você.
+            </h1>
+            
+            <p class="text-pureSilver/70 text-sm md:text-base leading-relaxed mb-6">
+              A <strong>Fluxentis Corretora de Seguros</strong>, baseada em Taubaté – SP com atendimento ampliado em todo o Brasil, nasceu com a missão de redefinir o mercado de seguros através de tecnologia, transparência e proximidade real.
+            </p>
+            <p class="text-pureSilver/70 text-sm md:text-base leading-relaxed mb-8">
+              Integrando orgulhosamente a <strong>Rede LojaCorr</strong>, temos conexão direta com mais de 40 seguradoras renomadas do mercado, o que nos permite desenhar propostas competitivas e totalmente independentes. Nosso atendimento é humanizado e focado em consultoria especializada, garantindo que o seu patrimônio corporativo ou pessoal tenha sempre a melhor blindagem possível de forma totalmente digital.
+            </p>
+
+            <div class="border-t border-white/10 pt-8 grid grid-cols-3 gap-6">
+              <div>
+                <span class="block text-lg font-display font-bold text-white mb-1">LojaCorr</span>
+                <span class="text-[10px] uppercase text-pureSilver/50">Maior Rede</span>
+              </div>
+              <div>
+                <span class="block text-lg font-display font-bold text-white mb-1">+40 Marcas</span>
+                <span class="text-[10px] uppercase text-pureSilver/50">Liberdade</span>
+              </div>
+              <div>
+                <span class="block text-lg font-display font-bold text-white mb-1">Nacional</span>
+                <span class="text-[10px] uppercase text-pureSilver/50">Cobertura</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 relative">
+            <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl border border-white/10 relative">
+              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800" alt="Consultores Fluxentis" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-transparent"></div>
+            </div>
+
+            <!-- Float values cards -->
+            <div class="absolute -bottom-8 left-8 right-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="glassmorphism p-4 rounded-xl border border-white/10 shadow-xl text-center">
+                <i data-lucide="sparkles" class="w-5 h-5 text-fluidCyan mx-auto mb-1"></i>
+                <h5 class="text-[11px] font-bold text-white uppercase tracking-wider">Inovação</h5>
+              </div>
+              <div class="glassmorphism p-4 rounded-xl border border-white/10 shadow-xl text-center">
+                <i data-lucide="shield" class="w-5 h-5 text-fluidCyan mx-auto mb-1"></i>
+                <h5 class="text-[11px] font-bold text-white uppercase tracking-wider">Segurança</h5>
+              </div>
+              <div class="glassmorphism p-4 rounded-xl border border-white/10 shadow-xl text-center">
+                <i data-lucide="users" class="w-5 h-5 text-fluidCyan mx-auto mb-1"></i>
+                <h5 class="text-[11px] font-bold text-white uppercase tracking-wider">Empatia</h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+
+    <!-- VIEW: CONTATO -->
+    <div id="view-contato" class="spa-view hidden">
+      <section class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <span class="text-fluidCyan text-xs uppercase tracking-widest font-bold mb-2 block">Canais de Contato</span>
+          <h1 class="text-4xl md:text-5xl font-display font-extrabold text-white mb-6">Conte Conosco em Todo o Brasil</h1>
+          <p class="text-pureSilver/60 max-w-2xl mx-auto text-sm">Fale com um de nossos consultores de forma rápida ou solicite a verificação de sua apólice e sinistro.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          
+          <!-- Contact Info + Leaflet custom dark map -->
+          <div class="lg:col-span-5 flex flex-col justify-between space-y-8">
+            <div class="space-y-6">
+              <div class="flex items-start space-x-4">
+                <div class="w-11 h-11 rounded-lg bg-royalBlue/10 flex items-center justify-center shrink-0 border border-royalBlue/20">
+                  <i data-lucide="map-pin" class="w-5 h-5 text-fluidCyan"></i>
+                </div>
+                <div>
+                  <h4 class="text-base font-display font-bold text-white mb-1">Sede de Atendimento</h4>
+                  <p class="text-pureSilver/60 text-sm">Taubaté - SP | Atendimento em Todo o Brasil</p>
+                </div>
+              </div>
+
+              <div class="flex items-start space-x-4">
+                <div class="w-11 h-11 rounded-lg bg-royalBlue/10 flex items-center justify-center shrink-0 border border-royalBlue/20">
+                  <i data-lucide="phone" class="w-5 h-5 text-fluidCyan"></i>
+                </div>
+                <div>
+                  <h4 class="text-base font-display font-bold text-white mb-1">Telefone / WhatsApp</h4>
+                  <p class="text-pureSilver/60 text-sm">(12) 98112-2726</p>
+                  <p class="text-pureSilver/60 text-xs mt-1 text-fluidCyan">Disponível para cotações e suporte rápido.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start space-x-4">
+                <div class="w-11 h-11 rounded-lg bg-royalBlue/10 flex items-center justify-center shrink-0 border border-royalBlue/20">
+                  <i data-lucide="clock" class="w-5 h-5 text-fluidCyan"></i>
+                </div>
+                <div>
+                  <h4 class="text-base font-display font-bold text-white mb-1">Horário de Atendimento</h4>
+                  <p class="text-pureSilver/60 text-sm">Segunda a Sexta: 08:30 às 18:30</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Leaflet Map Wrapper -->
+            <div class="w-full aspect-[4/3] rounded-2xl overflow-hidden border border-white/10 relative z-20 shadow-2xl">
+              <div id="contact-map" class="w-full h-full min-h-[250px] bg-slateMuted"></div>
+            </div>
+          </div>
+
+          <!-- Contact Form with modern glow -->
+          <div class="lg:col-span-7 bg-slateMuted/20 p-8 rounded-3xl border border-white/5 shadow-2xl relative">
+            <h3 class="text-xl font-display font-semibold text-white mb-6">Preencha o formulário e entraremos em contato</h3>
+            
+            <form id="contact-custom-form" class="space-y-6">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label class="block text-[10px] font-bold text-pureSilver/50 uppercase tracking-wider mb-2">Seu Nome</label>
+                  <input type="text" required class="form-input w-full bg-slateMuted/40 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-fluidCyan transition-colors text-sm" placeholder="Ex: Roberto Alencar">
+                </div>
+                <div>
+                  <label class="block text-[10px] font-bold text-pureSilver/50 uppercase tracking-wider mb-2">WhatsApp</label>
+                  <input type="tel" id="contact-phone-input" required class="form-input w-full bg-slateMuted/40 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-fluidCyan transition-colors text-sm" placeholder="(12) 99999-9999">
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-[10px] font-bold text-pureSilver/50 uppercase tracking-wider mb-2">Seu E-mail</label>
+                <input type="email" required class="form-input w-full bg-slateMuted/40 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-fluidCyan transition-colors text-sm" placeholder="roberto@empresa.com.br">
+              </div>
+
+              <div>
+                <label class="block text-[10px] font-bold text-pureSilver/50 uppercase tracking-wider mb-2">O que você deseja proteger?</label>
+                <select required class="form-input w-full bg-slateMuted/40 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-fluidCyan transition-colors text-sm">
+                  <option value="Seguro Auto" selected>Seguro Auto</option>
+                  <option value="Seguro Residencial">Seguro Residencial</option>
+                  <option value="Seguro Empresarial">Seguro Empresarial</option>
+                  <option value="Consórcios">Consórcios</option>
+                  <option value="Outros">Outras Opções de Seguro</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-[10px] font-bold text-pureSilver/50 uppercase tracking-wider mb-2">Mensagem (opcional)</label>
+                <textarea rows="4" class="form-input w-full bg-slateMuted/40 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-fluidCyan transition-colors text-sm" placeholder="Escreva brevemente os detalhes para facilitar nossa análise..."></textarea>
+              </div>
+
+              <div class="flex items-start space-x-2">
+                <input type="checkbox" required id="contact-consent" class="mt-1 accent-fluidCyan">
+                <label for="contact-consent" class="text-xs text-pureSilver/50 leading-relaxed">
+                  Concordo em fornecer meus dados sob as diretrizes de privacidade e LGPD da Fluxentis Seguros.
+                </label>
+              </div>
+
+              <button type="submit" class="w-full btn-glow text-white bg-gradient-to-r from-royalBlue to-fluidCyan font-bold py-4 rounded-xl shadow-lg transition-all text-xs uppercase tracking-wider">
+                Enviar Mensagem
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Interactive 4-Step Quote Modal with Premium Dynamic Inputs -->
+  <div id="quote-modal" class="fixed inset-0 z-50 bg-obsidian/85 backdrop-blur-md flex items-center justify-center p-4 hidden">
+    <div class="card-glass w-full max-w-xl rounded-3xl border border-white/10 overflow-hidden shadow-2xl relative">
+      <!-- Header -->
+      <div class="p-6 border-b border-white/5 flex items-center justify-between">
+        <h4 class="text-base font-display font-bold text-white uppercase tracking-wider">Simulador de Proposta Inteligente</h4>
+        <button onclick="window.closeModal()" class="text-pureSilver/50 hover:text-fluidCyan transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Step Progress Bar -->
+      <div class="h-1 bg-white/5 w-full">
+        <div id="modal-progress" class="h-full bg-gradient-to-r from-royalBlue to-fluidCyan w-1/4 transition-all duration-300"></div>
+      </div>
+
+      <!-- Step Content Area -->
+      <div class="p-8">
+        
+        <!-- STEP 1: Product Selection -->
+        <div id="modal-step-1" class="modal-step space-y-6">
+          <h5 class="text-xs font-bold text-fluidCyan uppercase tracking-widest">Etapa 1: Qual produto você gostaria de simular?</h5>
+          <div class="grid grid-cols-2 gap-3 max-h-[260px] overflow-y-auto pr-2" id="modal-product-grid">
+            <button class="modal-prod-btn p-4 rounded-xl border border-white/5 hover:border-fluidCyan bg-slateMuted/40 text-left flex items-center space-x-3 transition-all" data-product="Seguro Auto">
+              <i data-lucide="car" class="w-5 h-5 text-fluidCyan"></i>
+              <span class="text-xs font-semibold text-white">Seguro Auto</span>
+            </button>
+            <button class="modal-prod-btn p-4 rounded-xl border border-white/5 hover:border-fluidCyan bg-slateMuted/40 text-left flex items-center space-x-3 transition-all" data-product="Seguro Viagem">
+              <i data-lucide="plane" class="w-5 h-5 text-fluidCyan"></i>
+              <span class="text-xs font-semibold text-white">Seguro Viagem</span>
+            </button>
+            <button class="modal-prod-btn p-4 rounded-xl border border-white/5 hover:border-fluidCyan bg-slateMuted/40 text-left flex items-center space-x-3 transition-all" data-product="Consórcios">
+              <i data-lucide="wallet" class="w-5 h-5 text-fluidCyan"></i>
+              <span class="text-xs font-semibold text-white">Consórcios</span>
+            </button>
+            <button class="modal-prod-btn p-4 rounded-xl border border-white/5 hover:border-fluidCyan bg-slateMuted/40 text-left flex items-center space-x-3 transition-all" data-product="Plano de Saúde">
+              <i data-lucide="heart-pulse" class="w-5 h-5 text-fluidCyan"></i>
+              <span class="text-xs font-semibold text-white">Plano de Saúde</span>
+            </button>
+            <button class="modal-prod-btn p-4 rounded-xl border border-white/5 hover:border-fluidCyan bg-slateMuted/40 text-left flex items-center space-x-3 transition-all" data-product="Seguro de Vida">
+              <i data-lucide="heart" class="w-5 h-5 text-fluidCyan"></i>
+              <span class="text-xs font-semibold text-white">Seguro de Vida</span>
+            </button>
+            <button class="modal-prod-btn p-4 rounded-xl border border-white/5 hover:border-fluidCyan bg-slateMuted/40 text-left flex items-center space-x-3 transition-all" data-product="Outro Produto">
+              <i data-lucide="box" class="w-5 h-5 text-fluidCyan"></i>
+              <span class="text-xs font-semibold text-white">Outros</span>
+            </button>
+          </div>
+          <div class="flex justify-end pt-2">
+            <button onclick="window.modalNextStep()" class="text-white bg-royalBlue hover:bg-fluidCyan hover:text-obsidian font-bold px-6 py-2.5 rounded-xl text-xs uppercase tracking-wider transition-all">Avançar</button>
+          </div>
+        </div>
+
+        <!-- STEP 2: Personal Information -->
+        <div id="modal-step-2" class="modal-step hidden space-y-6">
+          <h5 class="text-xs font-bold text-fluidCyan uppercase tracking-widest">Etapa 2: Seus dados para contato</h5>
+          
+          <div class="space-y-4">
+            <div>
+              <label class="block text-[10px] font-bold text-pureSilver/60 uppercase tracking-wider mb-1">Nome Completo</label>
+              <input type="text" id="modal-name" required class="w-full bg-slateMuted/50 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-fluidCyan transition-colors" placeholder="Ex: Roberto Alencar">
+            </div>
+            <div>
+              <label class="block text-[10px] font-bold text-pureSilver/60 uppercase tracking-wider mb-1">Seu WhatsApp</label>
+              <input type="tel" id="modal-whatsapp" required class="w-full bg-slateMuted/50 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-fluidCyan transition-colors" placeholder="(12) 98112-2726">
+            </div>
+            <div>
+              <label class="block text-[10px] font-bold text-pureSilver/60 uppercase tracking-wider mb-1">E-mail</label>
+              <input type="email" id="modal-email" required class="w-full bg-slateMuted/50 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-fluidCyan transition-colors" placeholder="Ex: roberto@empresa.com.br">
+            </div>
+          </div>
+
+          <div class="flex justify-between items-center pt-4">
+            <button onclick="window.modalPrevStep()" class="text-pureSilver/60 hover:text-fluidCyan transition-colors text-xs uppercase tracking-wider font-bold">Voltar</button>
+            <button onclick="window.modalNextStep()" class="text-white bg-royalBlue hover:bg-fluidCyan hover:text-obsidian font-bold px-6 py-2.5 rounded-xl text-xs uppercase tracking-wider transition-all">Próximo</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: Dynamic context based questions -->
+        <div id="modal-step-3" class="modal-step hidden space-y-6">
+          <h5 class="text-xs font-bold text-fluidCyan uppercase tracking-widest" id="step-3-title">Etapa 3: Detalhes do Produto</h5>
+          
+          <div id="dynamic-fields" class="space-y-4">
+            <!-- Appended dynamically via app.js depending on the selected product -->
+          </div>
+
+          <div class="flex justify-between items-center pt-4">
+            <button onclick="window.modalPrevStep()" class="text-pureSilver/60 hover:text-fluidCyan transition-colors text-xs uppercase tracking-wider font-bold">Voltar</button>
+            <button onclick="window.modalSubmit()" class="text-white bg-gradient-to-r from-royalBlue to-fluidCyan font-bold px-8 py-3 rounded-xl text-xs uppercase tracking-wider transition-all">Gerar Cotação</button>
+          </div>
+        </div>
+
+        <!-- STEP 4: Success Visual State & Direct Custom WhatsApp link -->
+        <div id="modal-step-4" class="modal-step hidden text-center space-y-6">
+          <div class="w-16 h-16 bg-fluidCyan/10 rounded-full flex items-center justify-center mx-auto mb-4 border border-fluidCyan/30">
+            <i data-lucide="check" class="w-8 h-8 text-fluidCyan"></i>
+          </div>
+          <h4 class="text-xl font-display font-extrabold text-white">Solicitação Recebida!</h4>
+          <p class="text-pureSilver/60 text-sm max-w-sm mx-auto">Dados consolidados pela nossa inteligência. Clique no botão abaixo para encaminhar sua cotação diretamente via WhatsApp para agilizar seu atendimento:</p>
+          
+          <div class="pt-4 space-y-3">
+            <button id="modal-whatsapp-trigger" class="w-full flex items-center justify-center gap-2 text-white bg-gradient-to-r from-green-500 to-emerald-600 font-bold py-4 rounded-xl transition-all shadow-lg text-xs uppercase tracking-widest">
+              <i data-lucide="message-square" class="w-5 h-5"></i>
+              <span>Falar no WhatsApp Agora</span>
+            </button>
+            <button onclick="window.closeModal()" class="w-full bg-slateMuted text-white hover:bg-slate-700 py-3 rounded-xl text-xs font-bold uppercase tracking-wider transition-all">
+              Concluir e fechar
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Sticky WhatsApp Widget -->
+  <a href="https://wa.me/5512981122726" target="_blank" class="fixed bottom-6 right-6 z-40 bg-gradient-to-tr from-[#25D366] to-[#128C7E] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition-transform hover:scale-110 active:scale-95 focus:outline-none" aria-label="Suporte via WhatsApp">
+    <div class="absolute inset-0 bg-[#25D366]/30 rounded-full blur-md pulse-glow"></div>
+    <svg class="w-7 h-7 relative z-10 fill-current" viewBox="0 0 24 24">
+      <path d="M12.031 6c-2.767 0-5.01 2.244-5.01 5.012 0 1.011.298 1.955.805 2.747L6.93 17.5l3.856-.915c.756.402 1.62.632 2.535.632 2.766 0 5.01-2.24 5.01-5.012S14.796 6 12.031 6zm3.178 7.351c-.131-.067-.781-.385-.902-.428-.121-.044-.21-.067-.298.067-.088.133-.341.428-.418.514-.077.086-.154.097-.285.031-.132-.066-.558-.206-1.063-.655-.393-.351-.658-.784-.735-.916-.077-.133-.008-.204.058-.27.06-.059.132-.154.198-.231.066-.077.088-.132.132-.22.044-.088.022-.165-.011-.231-.033-.067-.298-.718-.408-.983-.107-.259-.216-.224-.298-.228-.077-.004-.165-.004-.253-.004-.088 0-.231.033-.351.165-.121.132-.462.451-.462 1.1s.473 1.275.539 1.363c.066.088.93 1.42 2.254 1.992.315.136.561.218.752.278.316.1.604.086.832.052.253-.038.781-.319.891-.627.11-.308.11-.571.077-.627-.033-.056-.121-.088-.253-.154z"/>
+    </svg>
+  </a>
+
+  <!-- Footer -->
+  <footer class="bg-[#0B0F19] border-t border-white/5 pt-20 pb-10 relative z-30">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-12 mb-16">
+      
+      <!-- Brand & Description -->
+      <div class="md:col-span-4 flex flex-col space-y-6">
+        <a href="#home" class="flex items-center space-x-3">
+          <div class="w-10 h-10 bg-gradient-to-tr from-royalBlue to-fluidCyan rounded-xl flex items-center justify-center">
+            <i data-lucide="shield" class="w-5 h-5 text-white"></i>
+          </div>
+          <span class="font-display font-extrabold text-xl tracking-tight text-white">FLUXENTIS</span>
+        </a>
+        <p class="text-pureSilver/60 text-sm leading-relaxed">
+          Seguros, Consórcios e Planos de Saúde com atendimento especializado e acesso às maiores seguradoras do Brasil. Proteção inteligente para tudo o que realmente importa.
+        </p>
+        <div class="text-xs text-pureSilver/40 space-y-1">
+          <p>Fluxentis Corretora de Seguros</p>
+          <p>Taubaté – SP | Atendimento Nacional</p>
+          <p>WhatsApp: (12) 98112-2726</p>
+        </div>
+      </div>
+
+      <!-- Quick links -->
+      <div class="md:col-span-2 space-y-4">
+        <h4 class="text-white font-display font-bold text-xs uppercase tracking-widest">Navegação</h4>
+        <ul class="space-y-2.5 text-sm text-pureSilver/60">
+          <li><a href="#home" class="hover:text-fluidCyan transition-colors">Início</a></li>
+          <li><a href="#produtos" class="hover:text-fluidCyan transition-colors">Produtos</a></li>
+          <li><a href="#sobre" class="hover:text-fluidCyan transition-colors">Sobre</a></li>
+          <li><a href="#contato" class="hover:text-fluidCyan transition-colors">Contato</a></li>
+        </ul>
+      </div>
+
+      <!-- Products Grid map -->
+      <div class="md:col-span-3 space-y-4">
+        <h4 class="text-white font-display font-bold text-xs uppercase tracking-widest">Destaques</h4>
+        <ul class="space-y-2.5 text-sm text-pureSilver/60">
+          <li><a href="#produtos" class="hover:text-fluidCyan transition-colors">Seguro Auto</a></li>
+          <li><a href="#produtos" class="hover:text-fluidCyan transition-colors">Seguro Viagem</a></li>
+          <li><a href="#produtos" class="hover:text-fluidCyan transition-colors">Consórcios</a></li>
+          <li><a href="#produtos" class="hover:text-fluidCyan transition-colors">Plano de Saúde</a></li>
+        </ul>
+      </div>
+
+      <!-- Legal & Social -->
+      <div class="md:col-span-3 space-y-4">
+        <h4 class="text-white font-display font-bold text-xs uppercase tracking-widest">Social & Suporte</h4>
+        <p class="text-sm text-pureSilver/60">Sede Taubaté - SP</p>
+        <div class="flex space-x-4 pt-2">
+          <a href="https://linkedin.com" target="_blank" class="text-pureSilver/60 hover:text-fluidCyan transition-colors" aria-label="LinkedIn"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+          <a href="https://instagram.com" target="_blank" class="text-pureSilver/60 hover:text-fluidCyan transition-colors" aria-label="Instagram"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom copyrights -->
+    <div class="max-w-7xl mx-auto px-6 border-t border-white/5 pt-8 flex flex-col sm:row flex-row justify-between items-center gap-4 text-xs text-pureSilver/40">
+      <div class="flex flex-wrap gap-4 justify-center sm:justify-start">
+        <span>© 2026 Fluxentis Corretora de Seguros. Todos os direitos reservados.</span>
+        <a href="#home" class="hover:text-fluidCyan transition-colors">Política de Privacidade</a>
+        <a href="#home" class="hover:text-fluidCyan transition-colors">Termos de Uso</a>
+      </div>
+      <span>Desenvolvido por <span class="text-fluidCyan font-bold">Fluxentis Technologies</span></span>
+    </div>
+  </footer>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Canvas Confetti for modal completion effect -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <!-- Leaflet Map JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <!-- Application Logic -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
